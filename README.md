@@ -1,4 +1,3 @@
-# TSW6223 Project
 # SemantiRead: A Semantic-Based Book Recommendation System
 ```
 Used of semantic web technologies:
