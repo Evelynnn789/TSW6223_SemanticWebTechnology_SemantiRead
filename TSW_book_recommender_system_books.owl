@@ -1,0 +1,1933 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+         xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+         xmlns:owl="http://www.w3.org/2002/07/owl#"
+         xml:base="http://example.org/books.owl"
+         xmlns="http://example.org/books.owl#">
+
+<owl:Ontology rdf:about="http://example.org/books.owl"/>
+
+<owl:DatatypeProperty rdf:about="#ISBN">
+  <rdfs:domain rdf:resource="#Book"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#BookTitle">
+  <rdfs:domain rdf:resource="#Book"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#Author">
+  <rdfs:domain rdf:resource="#Book"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#Category">
+  <rdfs:domain rdf:resource="#Book"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#Genre">
+  <rdfs:domain rdf:resource="#Book"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#Years_of_publication">
+  <rdfs:domain rdf:resource="#Book"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#Short_description">
+  <rdfs:domain rdf:resource="#Book"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#Language">
+  <rdfs:domain rdf:resource="#Book"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#Age_group">
+  <rdfs:domain rdf:resource="#Book"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#Reading_level">
+  <rdfs:domain rdf:resource="#Book"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#Format">
+  <rdfs:domain rdf:resource="#Book"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#Number_of_pages">
+  <rdfs:domain rdf:resource="#Book"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#ProductURL">
+  <rdfs:domain rdf:resource="#Book"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#Price_MYR">
+  <rdfs:domain rdf:resource="#Book"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</owl:DatatypeProperty>
+
+<owl:Class rdf:about="#Book">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+</owl:Class>
+
+<owl:NamedIndividual rdf:about="#book_1">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1250104319</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Flawed: A Novel (Flawed, 1)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cecelia Ahern</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">History, Politics &amp; Society</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">General Fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2017</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">In a breathtaking young adult debut,Flawed, the bestselling author of P.S. I Love You depicts a society in which perfection is paramount and any misstep leads to punishment.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teenagers</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">352</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/1250104319 </ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">50.0</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_2">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1250203554</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">We Are Water Protectors: (Caldecott Medal Winner)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Carole Lindstrom</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children &amp; Young Adult</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">General Fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2020</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">When a black snake threatens to destroy the Earth
+And poison her people’s water, one young water protector
+Takes a stand to defend Earth’s most sacred resource.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Beginner</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hardcover</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">40</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/1250203554</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">41.14</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_3">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1250762030</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">You've Reached Sam: A Novel</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dustin Thao</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Science,  Health &amp; Medicine</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">General Fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2021</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Seventeen-year-old Julie Clarke has her future all planned out―move out of her small town with her boyfriend Sam, attend college in the city; spend a summer in Japan. But then Sam dies. And everything changes.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teenagers</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hardcover</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">304</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/1250762030 </ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">40.89</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_4">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1328594424</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ghosts of Greenglass House: A Greenglass House Story</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kate Milford</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children &amp; Young Adult</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mystery / Horror</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2018</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Welcome to the irresistible world of Greenglass House, where thirteen-year-old Milo is spending the winter holidays stuck in a house full of strange guests who are not what they seem. There are fresh clues to uncover as friends old and new join in his search for a mysterious map and a famous smuggler’s lost haul.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">480</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/1328594424 </ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">31.33</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_5">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1338250973</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Grow Up, David! (David Books)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">David Shannon</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children &amp; Young Adult</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">General Fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2018</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Laugh-aloud humor abounds when David can't resist bugging his big brother. In this funny romp, David careens from one mischievous antic to the next... until he finally wins his brother's approval.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Beginner</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hardcover</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">32</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/1338250973</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">50.9</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_6">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1338286218</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Level 13 (A Slacker Novel)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gordon Korman</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children &amp; Young Adult</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">General Fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2020</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cameron Boxer, king of the slackers, has found something worth his time. By playing video games online in front of an audience he can find both fame AND fortune ― especially with Elvis (a beaver who seems to love video games as much as Cam) at his side.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">256</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/1338286218</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">35.49</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_7">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1338538241</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Forget Me Nat: A Graphic Novel (Nat Enough #2) (2)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Maria Scrivan</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children &amp; Young Adult</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Comic / Manga</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2020</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">It's called a crush for a reason...For the first time in her life, Natalie feels confident. Her talents are being recognized, she has supportive friends, and she's spending a ton of time with her crush, Derek! But when Derek tells Natalie that he just wants to be friends, Natalie's self-confidence quickly changes to self-doubt. As she tries to recover from her broken heart, Natalie casts aside her talents and even her friends. With no one to turn to, Natalie will have to pull herself out of this mess on her own.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">240</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/1338538241</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">35.19</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_8">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1338565311</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Silver Swamp: A Branches Book (The Last Firehawk #8)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Katrina Charman</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children &amp; Young Adult</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Action / Adventure</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2020</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pick a book. Grow a Reader!This series is part of Scholastic's early chapter book line, Branches, aimed at newly independent readers. With easy-to-read text, high-interest content, fast-paced plots, and illustrations on every page, these books will boost reading confidence and stamina. Branches books help readers grow!Blaze has been captured by giant birds! Tag and Skyla set off through the Cloud Kingdom to find her, using only their magical map as a guide. They must travel through the dangerous Silver Swamp, where threats are lurking around every corner. Will they be able to rescue Blaze? And will these friends get one step closer to discovering Blaze's family of lost firehawks? This fully-illustrated series makes a great introduction to fantasy and quest stories for younger readers!</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Beginner</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">96</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/1338565311</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">27.59</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_9">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1338776657</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Karen's Sleepover (Baby-Sitters Little Sister #9)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ann M. Martin </Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children &amp; Young Adult</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">General Fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2022</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">It's fun to be a Baby-sitters Little Sister!
+Karen's having her first sleepover ever! She and her friends are going to tell spooky stories, try on makeup, and raid the refrigerator.
+
+But then Karen and Nancy get into a big fight. Karen doesn't want Nancy to come to her party. A new girl comes instead, and she is no fun! What will Karen do now?</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Beginner</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">112</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/1338776657</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">27.34</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_10">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1368042376</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rick Riordan Presents: Fire Keeper, The-A Storm Runner Novel, Book 2 (Storm Runner, 2)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">J.C. Cervantes</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children &amp; Young Adult</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fantasy</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2019</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">	Zane Obispo, now with unstable fire powers, must rescue fellow godborns and his father (the Maya god Hurakan), while evading deadly gods and navigating a mythological world.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Beginner</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hardcover</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">448</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/1368041884</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">43.6</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_11">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1368066666</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Rick Riordan Presents: Lords of Night (Storm Runner)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">J.C. Cervantes</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children &amp; Young Adult</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fantasy</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2023</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Shadow bruja Ren Santiago, daughter of the Maya goddess of time, suspects that five rogue godborn kids are trying to awaken the dangerous Aztec Lords of Night. With none of her other friends available, Ren has to team up with a teen hybrid demon and an eleven-year-old hunter to stop them. But this is no ordinary challenge. It could well be an impossible one that leaves Ren questioning her very existence.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Beginner</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">336</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/1368066666</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">38.16</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_12">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1506718868</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Minecraft: Wither Without You Volume 2 (Graphic Novel)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kristen Gudsnuk</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arts, Media &amp; Entertainment</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Comic / Manga</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2021</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">After saving their mentor from the belly of a wither, twin monster hunters Cahira and Orion turn their sights on solving the mystery of their new friend's hostile mob lure curse. The team must seek out Senan's former sorcerer nemesis to find a cure for Atria's monster woes.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">88</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/1506718868</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">43.38</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_13">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1506718876</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Minecraft: Wither Without You Volume 3 (Graphic Novel)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kristen Gudsnuk</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arts, Media &amp; Entertainment</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Action / Adventure</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2022</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">After surviving the horrors of a zombie villager outbreak, the adventurers begin to make their way to Atria’s hometown of Woodhaven. But the journey is far from a smooth one, and dangers lurk around every corner, as our heroes witness more evidence of the Wither’s path of destruction across the overworld.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">80</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/1506718876</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">41.05</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_14">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1524875562</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Unicornado: Another Phoebe and Her Unicorn Adventure (Volume 16)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dana Simpson</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children &amp; Young Adult</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fantasy</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2022</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A new school year means many things for nine-year-old Phoebe Howell and her unicorn best friend, Marigold Heavenly Nostrils. They prepare for a school dance (lame!), meet new friends (ghosts and gnomes and goblins, OH MY!), and even experience a rare supernatural phenomenon called a Unicornado! In fact, sometimes things get almost too magical. Marigold’s presence attracts pixies, talking birds, and a sphinx, turning Phoebe’s house into a magical sylvan glen. And Marigold even briefly transforms Phoebe into a goblin. Whether they’re trick-or-treating, singing showtunes, or casting new spells, every day for Phoebe and Marigold is an adventure thanks to the power of friendship.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kindle</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">176</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/1524875562</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">27.63</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_15">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1534479449</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Spy School at Sea</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Stuart Gibbs</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children &amp; Young Adult</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Action / Adventure</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2022</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Thanks to the evidence Ben uncovered in his investigation of the Croatoan, the CIA has tracked his nemesis, Murray Hill, to Central America, where they believe he is boarding the world’s biggest cruise ship, The Emperor of the Seas, on its maiden voyage around the world.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kindle</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">384</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/1534479449</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">38.16</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_16">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1585364150</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Someplace to Call Home</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sandra Dallas</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children &amp; Young Adult</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">General Fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2020</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">In 1933, what's left of the Turner family--twelve-year-old Hallie and her two brothers--finds itself driving the back roads of rural America. The children have been swept up into a new migratory way of life. America is facing two devastating crises: the Great Depression and the Dust Bowl. Hundreds of thousands of people in cities across the country have lost jobs. In rural America it isn't any better as crops suffer from the never-ending drought. Driven by severe economic hardship, thousands of people take to the road to seek whatever work they can find, often splintering fragile families in the process.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kindle</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">240</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/1585364150</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">40.29</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_17">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1626723214</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Be Kind (Be Kind, 1)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pat Zietlow Miller</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children &amp; Young Adult</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">General Fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2018</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">When Tanisha spills grape juice all over her new dress, her classmate wants to make her feel better, wondering: What does it mean to be kind?</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Beginner</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hardcover</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">32</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/1626723214</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">40.24</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_18">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1919627332</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bilingual Short Story for Spanish Beginners. LA BAILADORA ASESINA - THE ASSASSIN DANCER: Learn Spanish the fun, easy way! (La Bailadora Asesina Trilogy) (Spanish Edition)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cristina López</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Education &amp; Reference</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2022</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Immerse yourself in Spanish learning through the pages of La Bailadora Asesina—a quirky mystery tale by Spanish language academic and social media creator Cristina López. Written entirely in the present tense and following a no dictionary method, this gripping page-turner lets you pick up grammar and vocabulary effortlessly as you go. And if you ever get stuck, you have an English translation to refer to. So ditch your dictionary and start reading Spanish the fun and easy way!</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Spanish</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teenager</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Beginner</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">96</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/1919627332</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">33.92</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_19">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1943330824</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Diary of a Minecraft Zombie Book 13: Friday Night Frights (13)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zack Zombie</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arts, Media &amp; Entertainment</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Humor</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2017</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">But here's the thing: Zombie and his best pals aren't going to let that happen!
+
+They're ready to jump in, battle Herobrine, and save the day.
+
+Can Zombie and his crew help Steve stop Herobrine's evil plan before it's too late?
+
+Or will they get into even more trouble in the wildest, craziest Minecraft adventure yet?
+
+There's only one way to find out!</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Beginner</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">234</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/1943330824</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">39.27</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_20">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1943330956</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Diary of a Minecraft Zombie Book 7: Zombie Family Reunion</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zack Zombie</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arts, Media &amp; Entertainment</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Humor</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2015</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zombie is on his way to the biggest event of his undead life-the 100th Year Zombie Family Reunion.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Beginner</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">150</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/1943330662</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">35.19</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_21">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1974702235</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">One-Punch Man, Vol. 15 (15)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ONE</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arts, Media &amp; Entertainment</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Action / Adventure</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2019</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nothing about Saitama passes the eyeball test when it comes to superheroes, from his lifeless expression to his bald head to his unimpressive physique. However, this average-looking guy has a not-so-average problem—he just can’t seem to find an opponent strong enough to take on!</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">208</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/1974702235</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">43.77</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_22">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1974752542</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JoJo's Bizarre Adventure: Part 7--Steel Ball Run, Vol. 1 (1) </BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hirohiko Araki</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arts, Media &amp; Entertainment</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Action / Adventure</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2025</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The legendary Shonen Jump series is now available in deluxe hardcover editions featuring color pages! JoJo’s Bizarre Adventure is a groundbreaking manga famous for its outlandish characters, wild humor, and frenetic battles.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teenagers</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hardcover</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">394</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/1974752542</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">101.84</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_23">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9780060507022</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">My Weird School #2: Mr. Klutz Is Nuts!</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dan Gutman</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children &amp; Young Adult</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Humor</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2004</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">In the second book of the original My Weird School series, Principal Klutz goes nuts! He wants to climb to the top of the Ella Mentry School flagpole. He even kissed a pig on the lips and painted his bald head orange. And now he wants to bungee jump off the roof of the school dressed as Santa Claus!</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Beginner</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">112</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/0060507020</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">23.73</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_24">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string"> 978-1440310218</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Perfect Edge: The Ultimate Guide to Sharpening for Woodworkers (Popular Woodworking)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ron Hock</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Crafts, Hobbies &amp; Home</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2009</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">If you've never experienced the pleasure of using a really sharp tool, you're missing one of the real pleasures of woodworking. In The Perfect Edge, the mystery of the elusive sharp edge is solved by long-time sharpening expert and tool maker Ron Hock. You'll soon find how easy and safe hand tools are to use.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">505</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B005GXQY6U</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">112.79</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_25">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0062279165</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Clark the Shark: Too Many Treats (I Can Read Level 1)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bruce Hale</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children &amp; Young Adult</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">General Fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2019</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">With easy-to-read text and Clark’s trademark rhymes, this chocolaty Level One tale will have beginning readers ready to take a bite out of reading. Also included are Clark the Shark’s Bite-Sized Facts, real facts on shark communication, behavior, and more.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Beginner</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">32</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/0062279165</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">20.33</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_26">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0062293834</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Left Out</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tim Green</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children &amp; Young Adult</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">General Fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2017</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Landon Dorch wants to be like everyone else. But his deafness and the way he talks have always felt like insurmountable obstacles. But now he finally sees his chance to fit in. Bigger and taller than any other seventh grader in his new school, Landon plans to use his size to his advantage and join the school’s football team. But the same speech problems and the cochlear implants that help him hear continue to haunt him.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">368</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/0062293834</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">29.67</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_27">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0147509920</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Quiet Power: The Secret Strengths of Introverted Kids</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Susan Cain</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children &amp; Young Adult</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2017</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Susan Cain sparked a worldwide conversation when she published Quiet: The Power of Introverts in a World That Can’t Stop Talking. With her inspiring book, she permanently changed the way we see introverts and the way introverts see themselves.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">288</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/0147509920</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">36.42</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_28">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0316262218</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Towers Falling</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jewell Parker Rhodes</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children &amp; Young Adult</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">General Fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2018</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">When her fifth-grade teacher hints that a series of lessons about home and community will culminate with one big answer about two tall towers once visible outside their classroom window, Dèja can't help but feel confused. She sets off on a journey of discovery, with new friends Ben and Sabeen by her side. But just as she gets closer to answering big questions about who she is, what America means, and how communities can grow (and heal), she uncovers new questions, too. Like, why does Pop get so angry when she brings up anything about the towers?</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">256</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/0316262218</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">29.67</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_29">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0316300861</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Life and Death: Twilight Reimagined (The Twilight Saga, 1.5)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Stephenie Meyer</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children &amp; Young Adult</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fantasy</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2022</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">When Beaufort Swan moves to the gloomy town of Forks and meets the mysterious, alluring Edythe Cullen, his life takes a thrilling and terrifying turn. With her porcelain skin, golden eyes, mesmerizing voice, and supernatural gifts, Edythe is both irresistible and enigmatic.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teenagers</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">480</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/0316300861</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">71.02</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_30">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0375871152</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Junie B. Jones #28: Turkeys We Have Loved and Eaten (and Other Thankful Stuff)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Barbara Park</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children &amp; Young Adult</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">General Fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2014</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gobble, gobble! Room One is getting ready for their very own Thanksgiving feast! There's even a contest to see which room can write the best thankful list. The winners will get a pumpkin pie! Only it turns out being thankful is harder than it looks. Because Junie B. is not actually thankful for Tattletale May. Or squash. Or scratchy pilgrim costumes. And pumpkin pie makes her vomit, anyway. Will Room One win the disgusting pie? Can May and Junie B. find common ground? Or will this Thanksgiving feast turn into a Turkey Day Disaster?</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Beginner</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">144</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/0375871152</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">23.64</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_31">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0380709538</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Runaway Ralph</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Beverly Cleary</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children &amp; Young Adult</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">General Fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2006</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">With a motorcycle to rev and the open road to see, Ralph S. Mouse is itching to run away from his overprotective family! But once he escapes to a summer campground nearby, the horrors of the wild make him doubt his plan. Angry cats, scary watchdogs, and grouchy gophers are only the half of it...</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Beginner</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">191</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/0380709538</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">27.13</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_32">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0399556869</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nyxia Unleashed (The Nyxia Triad)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Scott Reintgen</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children &amp; Young Adult</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fantasy</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2019</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Emmett Atwater thought Babel's game sounded easy. Get points. Get paid. Go home. But it didn't take long for him to learn that Babel's competition was full of broken promises, none darker or more damaging than the last one.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teenagers</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">416</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/0399556869</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">50.9</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_33">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0439706335</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Treasure Hunters (BONE #8)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jeff Smith</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children &amp; Young Adult</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Action / Adventure</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2008</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Bone cousins, Gran'ma Ben, and Thorn finally reach the city of Atheia, where they prepare to battle the Lord of the Locusts. The Pawan army has joined forces with Briar and the Rat Creatures, and danger increases as Thorn's visions get stronger. Meanwhile, Phoney Bone is convinced that Atheia is a city rich in gold, and he is determined to find it!</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">144</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/0439706335</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">32.22</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_34">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0451480341</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">These Witches Don't Burn</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Isabel Sterling</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children &amp; Young Adult</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">General Fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2020</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hannah's a witch, but not the kind you're thinking of. She's the real deal, an Elemental with the power to control fire, earth, water, and air. But even though she lives in Salem, Massachusetts, her magic is a secret she has to keep to herself. If she's ever caught using it in front of a Reg (non-witch), she could lose it. For good. So, Hannah spends most of her time avoiding her ex-girlfriend (and fellow Elemental Witch) Veronica, hanging out with her best friend, and working at the Fly by Night Cauldron selling candles and crystals to tourists, goths, and local Wiccans.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teenagers</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">336</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/0451480341</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">43.38</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_35">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">978-0062091970</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Story of the Trapp Family Singers</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Maria Augusta Trapp</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arts, Media &amp; Entertainment</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2011</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">With nearly 1,500 Broadway performances, six Tony Awards, more than three million albums sold, and five Academy Awards, The Sound of Music, based on the lives of Maria, the baron, and their singing children, is as familiar to most of us as our own family history. But much about the real-life woman and her family was left untold.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teenager</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">377</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B004MMEIV4</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">64.28</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_36">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">978-0132490498</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Designing the Obvious: A Common Sense Approach to Web &amp; Mobile Application Design (2nd Edition): A Common Sense Approach to Web &amp; Mobile Application Design (Voices That Matter)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jr. Hoekman, Robert</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Business &amp; Technology</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2010</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Designing the Obvious belongs in the toolbox of every person charged with the design and development of Web-based software, from the CEO to the programming team. Designing the Obvious explores the character traits of great Web applications and uses them as guiding principles of application design so the end result of every project instills customer satisfaction and loyalty. These principles include building only whats necessary, getting users up to speed quickly, preventing and handling errors, and designing for the activity. Designing the Obvious does not offer a one-size-fits-all development process--in fact, it lets you use whatever process you like. Instead, it offers practical advice about how to achieve the qualities of great Web-based applications and consistently and successfully reproduce them.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kindle</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">401</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B004GEATG6</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">160.77</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_37">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">978-0199912056</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Collision Course: Ronald Reagan, the Air Traffic Controllers, and the Strike that Changed America</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Joseph A. McCartin</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">History, Politics &amp; Society</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2011</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">In August 1981, the Professional Air Traffic Controllers Organization (PATCO) called an illegal strike. The new president, Ronald Reagan, fired the strikers, establishing a reputation for both decisiveness and hostility to organized labor. As Joseph A. McCartin writes, the strike was the culmination of two decades of escalating conflict between controllers and the government that stemmed from the high-pressure nature of the job and the controllers' inability to negotiate with their employer over vital issues. PATCO's fall not only ushered in a long period of labor decline; it also served as a harbinger of the campaign against public sector unions that now roils American politics.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">499</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B005G05WES</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">78.22</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_38">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">978-0231527095</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Most Important Thing: Uncommon Sense for the Thoughtful Investor (Columbia Business School Publishing)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Howard Marks</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Business &amp; Technology</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2011</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Howard Marks, the chairman and cofounder of Oaktree Capital Management, is renowned for his insightful assessments of market opportunity and risk. After four decades spent ascending to the top of the investment management profession, he is today sought out by the world's leading value investors, and his client memos brim with insightful commentary and a time-tested, fundamental philosophy. Now for the first time, all readers can benefit from Marks's wisdom, concentrated into a single volume that speaks to both the amateur and seasoned investor.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">196</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B004U5Q1O0</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">59.25</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_39">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">978-0307793690</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A Distant Mirror: The Calamitous 14th Century</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Barbara Wertheim Tuchman</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">History, Politics &amp; Society</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2011</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The fourteenth century reflects two contradictory images: on the one hand, a glittering age of crusades, cathedrals, and chivalry; on the other, a world plunged into chaos and spiritual agony. In this revelatory work, Barbara W. Tuchman examines not only the great rhythms of history but the grain and texture of domestic life: what childhood was like; what marriage meant; how money, taxes, and war dominated the lives of serf, noble, and clergy alike. Granting her subjects their loyalties, treacheries, and guilty passions, Tuchman re-creates the lives of proud cardinals, university scholars, grocers and clerks, saints and mystics, lawyers and mercenaries, and, dominating all, the knight—in all his valor and “furious follies,” a “terrible worm in an iron cocoon.”</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1018</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B004R1Q296</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">50.28</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_40">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">978-0307886958</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jeannie Out of the Bottle: A Memoir</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Barbara Eden, Wendy Leigh</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arts, Media &amp; Entertainment</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2011</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A magical, heartwarming memoir from one of Hollywood’s most beloved actresses, best known for her iconic role on I Dream of Jeannie</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teenager</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">283</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B004J4WNIK</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">63.48</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_41">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">978-0345531254</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Eleventh Day: The Full Story of 9/11 and Osama bin Laden</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Anthony Summers, Robbyn Swan</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">History, Politics &amp; Society</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2011</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">For most living Americans, September 11, 2001, is the darkest date in the nation’s history. But what exactly happened on 9/11? Could it have been prevented? And what remains unresolved? Here is the first panoramic, authoritative account of that tragic day—from the first brutal actions of the hijackers to our government’s flawed response; from the untruths told afterward by U.S. officials to the “elephant in the room” of the 9/11 Commission’s report—the clues that point to foreign involvement. New York Times bestselling authors Anthony Summers and Robbyn Swan write with access to thousands of recently released official documents, raw transcripts, fresh interviews, and the perspective that can come only from a decade of research and evaluation. Riveting, revelatory, and thoroughly sourced, The Eleventh Day is updated for this edition—with new reporting on a development that the former cochairman of Congress’s 9/11 probe calls the most important in years.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">930</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B004P8JPMC</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">79.77</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_42">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">978-0740793271</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Secret Language of Knitters</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mary Beth Temple</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Crafts, Hobbies &amp; Home</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2011</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The expert knitter and author of Hooked for Life shares an irreverent guide to the loopy world of knitting jargon from “Acrylic” to “Yarn Porn”.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teenager</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kindle</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">126</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B004Y6J6GU</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">42.28</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_43">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">978-0857210456</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Heavenly Man: The remarkable true story of Chinese Christian Brother Yun</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Brother Yun</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Religion &amp; Spirituality</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2011</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">This is the gripping story of how God took a young, half-starved boy from a poor village in Henan province and placed him on the front line for Jesus, in the face of impossible odds. Instead of focusing on the many miracles or experiences of suffering, however, Yun turns his gaze to and centers his story on the character and beauty of Jesus. Interspersed with his personal account are contributions from his wife, Deling, made mostly during her husband's frequent periods of imprisonment.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">360</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B004SBF7OQ</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">44.73</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_44">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">978-0984157617</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Save the Cat! ® Strikes Back</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Blake Snyder</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Education &amp; Reference</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">General Fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2009</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Blake Snyder, author of Save the Cat! and Save the Cat! Goes to the Movies, has delivered the book countless readers and students have clamored for. Inspired by questions from his workshops, lectures, and emails, Blake listened to you and provides new tips, tactics, and techniques to solve your writing problems and create stories!</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teenagers</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kindle</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">201</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B004QT6Z0A</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">42.28</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_45">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">978-1101514115</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Built to Sell: Creating a Business That Can Thrive Without You</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">John Warrillow</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Business &amp; Technology</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2011</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">According to John Warrillow, the number one mistake entrepreneurs make is to build a business that relies too heavily on them. Thus, when the time comes to sell, buyers aren't confident that the company-even if it's profitable-can stand on its own. To illustrate this, Warrillow introduces us to a fictional small business owner named Alex who is struggling to sell his advertising agency. Alex turns to Ted, an entrepreneur and old family friend, who encourages Alex to pursue three criteria to make his business sellable: * Teachable: focus on products and services that you can teach employees to deliver. * Valuable: avoid price wars by specialising in doing one thing better than anyone else. * Repeatable: generate recurring revenue by engineering products that customers have to repurchase often.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hardcover</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">188</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B004IYISQW</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">84.43</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_46">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">978-1429921213</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ruby Red (Ruby Red Trilogy Book 1)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kerstin Gier</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arts, Media &amp; Entertainment</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fantasy</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2011</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gwyneth Shepherd's sophisticated, beautiful cousin Charlotte has been prepared her entire life for traveling through time. But unexpectedly, it is Gwyneth who in the middle of class takes a sudden spin to a different era!
+Gwyneth must now unearth the mystery of why her mother would lie about her birth date to ward off suspicion about her ability, brush up on her history, and work with Gideon—the time traveler from a similarly gifted family that passes the gene through its male line, and whose presence becomes, in time, less insufferable and more essential. Together, Gwyneth and Gideon journey through time to discover who, in the 18th century and in contemporary London, they can trust.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teenagers</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">337</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B004GHN2JY</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">28.82</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_47">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">978-1429921923</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Letters to a Young Novelist</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mario Vargas Llosa</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arts, Media &amp; Entertainment</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2011</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">In Letters to a Young Novelist, Mario Vargas Llosa condenses a lifetime of writing, reading, and thought into an essential manual for aspiring writers. Drawing on the stories and novels of writers from around the globe—including Borges, Bierce, Céline, Cortázar, Faulkner, Kafka, Robbe-Grillet and others—he lays bare the inner workings of fiction, all the while urging young novelists not to lose touch with the elemental urge to create.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">146</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B004QGYWCQ</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">59.46</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_48">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">978-1429952231</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Amusing the Million: Coney Island at the Turn of the Century (American Century)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">John F. Kasson</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">History, Politics &amp; Society</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2024</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Coney Island: the name still resonates with a sense of racy Brooklyn excitement, the echo of beach-front popular entertainment before World War I. Amusing the Million examines the historical context in which Coney Island made its reputation as an amusement park and shows how America's changing social and economic conditions formed the basis of a new mass culture. Exploring it afresh in this way, John Kasson shows Coney Island no longer as the object of nostalgia but as a harbinger of modernity--and the many photographs, lithographs, engravings, and other reproductions with which he amplifies his text support this lively thesis.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">129</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B005E8AKBW</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">23.06</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_49">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">978-1433669002</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Old Testament Survey</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paul R. House, Eric Mitchell</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Religion &amp; Spirituality</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2007</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">This second edition of the widely used and highly praised Old Testament Survey revises the original edition and greatly expands its attention to historical and geographical topics. These are combined with the first edition’s focus on literature and narrative, and an increased amount of improved maps are also included. In all, the book charts every major element that unifies the Old Testament, making it an excellent companion for Bible reading.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hardcover</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">565</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B004OR17SE</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">143.85</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_50">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">978-1439187029</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Unorthodox: The Scandalous Rejection of My Hasidic Roots</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Deborah Feldman</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">History, Politics &amp; Society</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2012</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Unorthodox is the bestselling memoir of a young Jewish woman’s escape from a religious sect, in the tradition of Ayaan Hirsi Ali’s Infidel and Carolyn Jessop’s Escape, featuring a new epilogue by the author.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">273</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B005GG0M60</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">42.26</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_51">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">978-1440223983</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Antique Firearms Assembly/Disassembly: The comprehensive guide to pistols, rifles &amp; shotguns</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">David Chicoine</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Crafts, Hobbies &amp; Home</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2005</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">For the collector, for the hobbyist, for the amateur gunsmith, Antique Firearms Assembly/Disassembly is an invaluable reference tool. Written in plain English and profusely illustrated, Antique Firearms Assembly/Disassembly provides detailed procedures for taking down and reassembling a tremendous variety of original and replica handguns, rifles, and shotguns. Whether you're simply cleaning a Colt 1836 Paterson replica revolver or replacing the entire bolt assembly on a Marlin 1895 lever action, Antique Firearms Assembly/Disassembly will help you avoid common mistakes, expensive pitfalls, and unnecessary headaches. It's a must-have addition to any gun owner's library!</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">530</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B0056JSME6</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">444.32</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_52">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">978-1442408944</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Aristotle and Dante Discover the Secrets of the Universe</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Benjamin Alire SÃ¡enz</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arts, Media &amp; Entertainment</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2012</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Aristotle is an angry teen with a brother in prison. Dante is a know-it-all who has an unusual way of looking at the world. When the two meet at the swimming pool, they seem to have nothing in common. But as the loners start spending time together, they discover that they share a special friendship—the kind that changes lives and lasts a lifetime. And it is through this friendship that Ari and Dante will learn the most important truths about themselves and the kind of people they want to be.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teenager</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hardcover</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">376</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B0055OJC78</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">41.35</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_53">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">978-1451617351</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Illusion: A Novel</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Frank Peretti</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Religion &amp; Spirituality</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mystery / Horror</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2012</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The New York Times bestselling author of This Present Darkness and “master storyteller” (Karen Kingsbury, New York Times bestselling author) crafts a stunning thriller about a grieving husband who encounters a mysterious teen identical to his dead wife. Is this magic at work or something darker?</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">580</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B005FLOEJW</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">49.92</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_54">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">978-1451651645</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11/22/63: A Novel</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Stephen King</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arts, Media &amp; Entertainment</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mystery / Horror</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2011</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">This enhanced Kindle edition contains a 13-minute film, written and narrated by Stephen King and enhanced with historic footage from CBS News, that will take you back—as King’s novel does—to Kennedy era America.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hardcover</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1121</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B004Q7CIFI</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">83.88</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_55">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">978-1462500741</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Psychoanalytic Case Formulation</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nancy McWilliams</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Science,  Health &amp; Medicine</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1999</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">What kinds of questions do experienced therapists ask themselves when facing a new client? How can clinical expertise be taught? From the author of the landmark Psychoanalytic Diagnosis, this book takes clinicians step-by- step through developing an understanding of each client's unique psychology and using this information to guide and inform treatment decisions. McWilliams shows that while seasoned practitioners rely upon established diagnostic categories for record-keeping and insurance purposes, their actual clinical concepts and practices reflect more inferential, subjective, and intuitive processes. Interweaving illustrative case examples with theoretical insights and clinically significant research, chapters cover assessment of client temperament, developmental issues, defenses, affects, identifications, relational patterns, self-esteem needs, and pathogenic beliefs.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hardcover</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">268</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B005DIAT0K</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">178.17</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_56">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">978-1591439059</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Giza Power Plant: Technologies of Ancient Egypt</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Christopher Dunn</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arts, Media &amp; Entertainment</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1998</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Did a highly advanced civilization exist in prehistory? Is the Giza Pyramid a remnant of their technology? Then, what was the power source that fueled such a civilization? The technology of harmonic resonance, claims renowned master craftsman and engineer Christopher Dunn. In a brilliant piece of reverse engineering based on twenty years of research, Dunn reveals that the Great Pyramid of Giza was actually a large acoustical device! By its size and dimensions, this crystal edifice created a harmonic resonance with the Earth and converted Earth's vibrational energies to microwave radiation. The author shows how the pyramid's numerous chambers and passageways were positioned with the deliberate precision to maximize its acoustical qualities. This may be the same technology discovered by Nikola Tesla and the solution to our own clean energy needs.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kindle</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">388</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B005IQ65B4</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">38.03</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_57">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">978-1607741077</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Italian Baker, Revised: The Classic Tastes of the Italian Countryside--Its Breads, Pizza, Focaccia, Cakes, Pastries, and Cookies [A Baking Book]</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Carol Field</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Crafts, Hobbies &amp; Home</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2011</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The only comprehensive book, in English or Italian, to cover the entire range of Italian baking, from breadsticks and cornetti to focaccia, tarts, cakes, and pastries. This latest edition, updated for a new generation of home bakers, has added four-color photography throughout, plus new recipes, ingredients and equipment sections, source guides, and weights.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hardcover</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">432</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B004N63694</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">102.88</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_58">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">978-1609183080</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ethnicity and Family Therapy</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Monica McGoldrick</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">History, Politics &amp; Society</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2005</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">This widely used clinical reference and text provides a wealth of knowledge on culturally sensitive practice with families and individuals from over 40 different ethnic groups. Each chapter demonstrates how ethnocultural factors may influence the assumptions of both clients and therapists, the issues people bring to the clinical context, and their resources for coping and problem solving.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hardcover</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">819</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B005DIANV0</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">94.97</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_59">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">978-1611641158</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Feasting on the Word: Year B, Volume 1: Advent through Transfiguration (Feasting on the Word: Year B volume)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">David L. Bartlett</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Religion &amp; Spirituality</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2008</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">With this new lectionary commentary series, Westminster John Knox offers the most extensive resource for preaching on the market today. When complete, the twelve volumes of the series will cover all the Sundays in the three-year lectionary cycle, along with movable occasions, such as Christmas Day, Epiphany, Holy Week, and All Saints' Day.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hardcover</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1107</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B0053QLTNS</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">123.74</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_60">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">978-1615471027</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Slaying Excel Dragons: A Beginners Guide to Conquering Excel's Frustrations and Making Excel Fun</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mike Girvin</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Business &amp; Technology</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2011</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">This enthusiastic introduction provides support for Excel beginners and focuses on using the program immediately for maximum efficiency. With 1,104 screenshots and explicit information on everything from rows, columns, and cells to subtotaling, sorting, and pivot tables, this guide aims to alleviate the frustrations that come with using the program for the first time. This manual offers strategies for avoiding problems and streamlining efficiency and assists readers from start to finish, turning Excel 2010 novices into experts.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teenager</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">578</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B0050JRCAC</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">72.49</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_61">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">978-1626367951</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Homemade Contrivances and How to Make Them: 1001 Labor-Saving Devices for Farm, Garden, Dairy, and Workshop</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Skyhorse Publishing</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Crafts, Hobbies &amp; Home</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2007</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The traditional American devices contained in this intriguing compilation date from an era long before milking machines, pesticide sprayers, and industrial hay bailers. Yet the simple inventions described for doing everything from managing young bulls to protecting drain outlets can be just as useful for today's farmer as they were for the homesteaders of over a century ago. Discover how to make such items as a movable nest for hens, a ribless boat, a contraption to extricate a mired animal, a farm cart with adjustable racks for larger loads, a wire fence tightener, a fruit picker, a grindstone set and frame, and much more. This book is a boon for the rancher, farmer, or anyone who loves the rural life.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">721</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B004N62HPS</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">71.86</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_62">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">978-1846425592</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Complete Guide to Asperger's Syndrome</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dr Anthony Attwood</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Education &amp; Reference</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2006</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Complete Guide to Asperger's Syndrome is the definitive handbook for anyone affected by Asperger's syndrome (AS). Now including a new introduction explaining the impact of DSM-5 on the diagnosis and approach to AS, it brings together a wealth of information on all aspects of the syndrome for children through to adults.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">418</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B0050IY61G</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">139.44</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_63">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">978-1878823441</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Marijuana Horticulture: The Indoor/Outdoor Medical Grower's Bible</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jorge Cervantes</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Crafts, Hobbies &amp; Home</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2011</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">With 512 full color pages and 1120 full color photographs and illustrations, Marijuana Horticulture: The Indoor/Outdoor Medical Grower's Bible is the most complete cultivation book available. The Fifth Edition of the former Indoor Marijuana Horticulture: The Indoor Bible was originally published in 1983, when it immediately became a best seller. More than 500,000 copies of the Indoor Bible are in print in Dutch, English, French, German and Spanish. New greenhouse and outdoor growing chapters make this a book both indoor and outdoor growers will keep under thumb. The other 15 chapters (17 total) are all updated with the most current information, completely rewritten and significantly expanded. For example, Dr. John McPartland contributed an all new medical section - The books credits list more than 300 contributors and reads like a who's who in the world of cannabis cultivation.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">511</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B004WKUY2S</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">117.86</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_64">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B004JU0ZL6</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Spirit of Laws</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Montesquieu</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Education &amp; Reference</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2011</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Montesquieu's The Spirit of Laws [l'Esprit des Lois] (1748, 1752 ed.). Translated from French to English by Thomas Nugent. All footnotes are included and have been converted to chapter endnotes. Spelling has been modernized.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">499</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B004JU0ZL6</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">63.51</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_65">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B005C16286</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">King James Bible (KJV)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">King James Version</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Religion &amp; Spirituality</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2014</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">400TH ANNIVERSARY OF THE KING JAMES BIBLE
+The Bible is the best selling book in the world, and the King James Bible is its most famous translation. Translated by 47 scholars and completed in 1611, the King James Bible was the most influential book in the world and is renowned for its beauty and poetry. We are celebrating the 400th anniversary of its completion by offering it for Kindle, now in a format where you can finally find verses faster than the old-fashioned paper version.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kindle</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3358</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B005C16286</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.19</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_66">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B005DG9MUA</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Art of War (Spanish Edition)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sun Tzu</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arts, Media &amp; Entertainment</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">General Fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2011</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">He inspired Napoleon, Machiavelli, Mao Zedong and many other historical figures. This two-hundred-year-old book is one of the most important classical Chinese texts, in which, despite the time that has elapsed, none of its maxims has become outdated, nor is there a single piece of advice that is not useful today. But General Sun Tzu's work is not only a book on military practice, but a treatise that teaches the supreme strategy of wisely applying knowledge of human nature in moments of confrontation. It is not, therefore, a book about war; It is a work to understand the roots of a conflict and seek a solution. "The best victory is to win without fighting," Sun Tzu tells us, "and that is the distinction between the prudent man and the ignorant."</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Spanish</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kindle</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">106</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B005DG9MUA</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.19</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_67">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00CREE1D4</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Case Studies in Engineering Design</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cliff Matthews</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Science,  Health &amp; Medicine</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1998</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A multidisciplinary introduction to engineering design using real-life case studies.Case Studies in Engineering Design provides students and practising engineers with many practical and accessible case studies which are representative of situations engineers face in professional life, and which incorporate a range of engineering disciplines.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">272</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00CREE1D4</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">255.93</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_68">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00CTUG7DI</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Son of Neptune (The Heroes©of Olympus 2) (Spanish Edition)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rick Riordan</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">History, Politics &amp; Society</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fantasy</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2013</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Percy is confused. When he awoke after his long sleep, he didn't know much more than his name. His brain-fuzz is lingering, even after the wolf Lupa told him he is a demigod and trained him to fight. Somehow Percy managed to make it to the camp for half-bloods, despite the fact that he had to continually kill monsters that, annoyingly, would not stay dead. But the camp doesn't ring any bells with him.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Spanish</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teenagers</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hardcover</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">464</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00CTUG7DI</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">75.66</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_69">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00CWR51I0</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">An Illustrated Guide to Linear Programming</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Saul I. Gass</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Business &amp; Technology</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2013</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">"I would not hesitate to recommend the book." — Industrial Engineering
+Linear programming is an extremely effective problem-solving tool, with applications in business, agriculture, government, manufacturing, transportation, engineering, and many other areas. This very readable book presents an elementary introduction to linear programming in a refreshing, often humorous style.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">192</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00CWR51I0</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">40.08</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_70">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00D8X52YA</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sisters of the East End</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Helen Batten</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Religion &amp; Spirituality</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2013</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Heart-warming tales of nursing and midwifery from the Sisters who worked with Jennifer Worth.
+
+‘A second’s silence and then an almighty scream. It was the most moving thing I had ever seen … A baby, a real live baby, another human life had entered the world. It didn’t seem possible and yet I had witnessed it with my very own eyes.’</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kindle</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">322</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00D8X52YA</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">67.74</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_71">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00DTTEDLQ</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Muhammad: A Prophet for Our Time</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Karen Keishin Armstrong</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Religion &amp; Spirituality</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2013</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Muhammad presents a fascinating portrait of the founder of a religion that continues to change the course of world history. Muhammad’s story is more relevant than ever, because it offers crucial insight into the true origins of an increasingly radicalized Islam. Countering those who dismiss Islam as fanatical and violent, Karen Armstrong, author of Islam and A History of God, offers a clear, accessible, and balanced portrait of the central figure of one of the world’s great religions.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">256</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00DTTEDLQ</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">39.78</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_72">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00DUCUVXQ</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A Woman Lost</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">T. B. Markinson</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">History, Politics &amp; Society</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">General Fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2014</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Can Lizzie find her way?
+
+Elizabeth “Lizzie” Petrie has it all. She’s rich, intelligent, and successful. None of this matters to her mom. Les-Bi-An. That’s all her mom sees.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">264</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00DUCUVXQ</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">59.27</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_73">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00E4UWU0U</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Best of Zane Grey, Outdoorsman: Hunting and Fishing Tales (Classics of American Sport)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">George Reiger</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arts, Media &amp; Entertainment</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">General Fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1992</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Stories by a master storyteller recapture an era of wild adventures, legendary sportsmen, and rugged landscapes in some of the world's most exotic locales.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">368</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00E4UWU0U</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">29.78</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_74">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00EA7UK72</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sports Sponsorship: Principles and Practices</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">John A. Fortunato</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Business &amp; Technology</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2013</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">This book focuses on how the sponsorship of sports works: the costs, the goals, evaluation and selection of the property a sponsor chooses, how to activate a sponsorship, how to create a brand association, public relations and brand image possibilities. Anything is possible in a sponsorship, it is simply what the sponsor and the property can agree to during their negotiations. </Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">228</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00EA7UK72</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">169.25</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_75">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00EMVH55G</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Theory of Addiction (Addiction Press)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Robert West</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">History, Politics &amp; Society</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2013</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The word ‘addiction’ these days is used to refer to a chronic condition where there is an
+unhealthily powerful motivation to engage in a particular behaviour. This can be driven by
+many different factors – physiological, psychological, environmental and social.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">274</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00EMVH55G</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">164.93</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_76">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00ETOSR7Q</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">P-47 Pilots - The Fighter-Bomber Boys</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tom Glenn</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">History, Politics &amp; Society</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2013</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">This is a book about combat in WWII. It is also about patriotism, honor and plain old fashioned guts to do a job that had to be done regardless of personal sacrifice.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kindle</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">160</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00ETOSR7Q</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">36.01</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_77">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00EXBRFXM</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Italian Folktales</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Italo Calvino</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">History, Politics &amp; Society</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">General Fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1992</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Filled with kings and peasants, saints and ogres—as well as some quite extraordinary plants and animals—these two hundred tales bring to life Italy’s folklore, sometimes with earthy humor, sometimes with noble mystery, and sometimes with the playfulness of sheer nonsense.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">800</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00EXBRFXM</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">78.76</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_78">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00EZU4H3M</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The CRA's Guide to Monitoring Clinical Research, Third Edition</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Karen E. Woodin</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Science,  Health &amp; Medicine</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2011</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The CRA's Guide to Monitoring Clinical Research, now in its third edition, continues to be a key resource for both novice and experienced CRAs seeking to learn more about the field of monitoring or to better understand their roles and responsibilities as the industry becomes more global and technologically focused. With helpful tips and strategies, checklists, personal experiences, key takeaways and exercises, plus new chapters on clinical trial roles and responsibilities, monitoring for device and biologic trials, globalization of studies, EDC and more, The CRA's Guide is a must-have training and educational tool that you ll refer to again and again.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">664</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00EZU4H3M</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">147.85</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_79">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00F1W0RCS</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Please Be with Me: A Song for My Father, Duane Allman</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Galadrielle Allman</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arts, Media &amp; Entertainment</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2014</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Galadrielle Allman went to her first concert as an infant in diapers, held in her teenage mother’s arms. Playing was her father—Duane Allman, who would become one of the most influential and sought-after musicians of his time. Just a few short years into his remarkable career, he was killed in a motorcycle accident at the age of twenty-four. His daughter was two years old.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hardcover</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">400</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00F1W0RCS</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">84.56</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_80">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00F3HGA2C</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">One Piece, Vol. 3: Don't Get Fooled Again (One Piece Graphic Novel)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Eiichiro Oda</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arts, Media &amp; Entertainment</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Comic / Manga</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2004</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Join Monkey D. Luffy and his swashbuckling crew in their search for the ultimate treasure, One Piece!
+
+As a child, Monkey D. Luffy dreamed of becoming King of the Pirates. But his life changed when he accidentally gained the power to stretch like rubber…at the cost of never being able to swim again! Years, later, Luffy sets off in search of the “One Piece,” said to be the greatest treasure in the world...</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teenagers</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">200</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00F3HGA2C</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">42.32</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_81">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00F3HJM0E</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">One Piece, Vol. 41: Declaration of War (One Piece Graphic Novel)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Eiichiro Oda</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arts, Media &amp; Entertainment</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Comic / Manga</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2004</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Join Monkey D. Luffy and his swashbuckling crew in their search for the ultimate treasure, One Piece!
+
+As a child, Monkey D. Luffy dreamed of becoming King of the Pirates. But his life changed when he accidentally gained the power to stretch like rubber…at the cost of never being able to swim again! Years, later, Luffy sets off in search of the “One Piece,” said to be the greatest treasure in the world...</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teenagers</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">232</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00F3HJM0E</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">39.36</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_82">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00F8FG6IC</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ender's Game Boxed Set I: Ender's Game, Ender's Shadow, Shadow of the Hegemon (The Ender Quintet Boxset Book 1)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Orson Scott Card</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arts, Media &amp; Entertainment</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fantasy</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2013</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ender’s Game opens in the last desperate days of Earth’s war against the implacable insectoid aliens. In order to develop a secure defense against a hostile alien race's next attack, government agencies breed child geniuses and train them as soldiers.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kindle</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">941</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00F8FG6IC</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">98.2</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_83">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00FEZ24DM</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Lone Ranger and Tonto Fistfight in Heaven: Stories</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sherman Alexie</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arts, Media &amp; Entertainment</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">General Fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2013</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sherman Alexie’s darkly humorous story collection weaves memory, fantasy, and stark reality to powerfully evoke life on the Spokane Indian Reservation.
+
+The twenty-four linked tales in Alexie’s debut collection—an instant classic—paint an unforgettable portrait of life on and around the Spokane Indian Reservation, a place where “Survival = Anger x Imagination,” where HUD houses and generations of privation intertwine with history, passion, and myth.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kindle</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">234</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00FEZ24DM</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">35.25</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_84">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00FLO0F78</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kindly Inquisitors: The New Attacks on Free Thought</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jonathan Rauch</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">History, Politics &amp; Society</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2014</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">“A liberal society stands on the proposition that we should all take seriously the idea that we might be wrong. This means we must place no one, including ourselves, beyond the reach of criticism; it means that we must allow people to err, even where the error offends and upsets, as it often will.” So writes Jonathan Rauch in Kindly Inquisitors, which has challenged readers for more than twenty years with its bracing and provocative exploration of the issues surrounding attempts to limit free speech. In it, Rauch makes a persuasive argument for the value of “liberal science” and the idea that conflicting views produce knowledge within society.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">216</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00FLO0F78</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">71.77</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_85">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00FSV7JH8</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">George Harrison: Behind The Locked Door</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Graeme Thomson</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arts, Media &amp; Entertainment</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2016</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Behind The Locked Door is Graeme Thomson's rich, insightful account of George Harrison's extraordinary life and career.
+
+As a Beatle, Harrison underwent a bewilderingly compressed early adulthood, buffeted by unprecedented levels of fame and success. "Beatlemania" offered remarkable experiences and opportunities but ultimately left him unsettled and unfulfilled. His life became a quest for deeper meaning which travelled far beyond the parameters of his former band and, indeed, music itself.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paperback</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">488</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00FSV7JH8</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60.62</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_86">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00FUX0BWO</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Redeemed: A House of Night Novel</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">P. C. Cast</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arts, Media &amp; Entertainment</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fantasy</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2014</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zoey Redbird is in trouble. Having released the Seer Stone to Aphrodite, and surrendered herself to the Tulsa Police, she has isolated herself from her friends and mentors, determined to face the punishment she deserves―even if that means her body will reject the change, and begin to die. Only the love of those closest to her can save her from the Darkness in her spirit; but a terrible evil has emerged from the shadows, more powerful than ever…</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Young Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hardcover</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">320</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00FUX0BWO</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">52.07</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_87">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00FWOKE28</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Essential Calvin and Hobbes: A Calvin and Hobbes Treasury</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bill Watterson</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arts, Media &amp; Entertainment</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Humor</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2013</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Essential Calvin and Hobbes: A Calvin and Hobbes Treasury is a compelling story of technological wonders, set within the world of Biography literature.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Beginner</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kindle</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">256</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00FWOKE28</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">55.03</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_88">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00G1SD54S</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Thunder at Twilight: Vienna 1913/1914</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Frederic Morton</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">History, Politics &amp; Society</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2014</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Thunder at Twilight is a landmark historical vision, drawing on hitherto untapped sources to illuminate two crucial years in the life of the extraordinary city of Vienna-and in the life of the twentieth century.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kindle</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">420</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00G1SD54S</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">42.32</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_89">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00G1TOJ7Y</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">All the Light We Cannot See</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Anthony Doerr</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">History, Politics &amp; Society</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">General Fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2014</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Winner of the Pulitzer Prize and National Book Award finalist, the beloved instant New York Times bestseller and New York Times Book Review Top 10 Book about a blind French girl and a German boy whose paths collide in occupied France as both try to survive the devastation of World War II.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hardcover</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">531</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00G1TOJ7Y</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">50.97</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_90">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00G4QYBFO</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Moosewood Restaurant Cooks at Home: Fast and Easy Recipes for Any Day</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Moosewood Collective</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Crafts, Hobbies &amp; Home</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1994</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The latest of the popular Moosewood Restaurant cookbooks offers more than 150 time-efficient and easy-to-follow recipes for delicious and healthy dishes, many of them vegetarian, along with tips on cooking techniques, menu planning, and more. Tour.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hardcover</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">416</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00G4QYBFO</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">146.37</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_91">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00G8OIFYU</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Writing With Emotion, Tension, and Conflict: Techniques for Crafting an Expressive and Compelling Novel</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cheryl St.John</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Education &amp; Reference</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2013</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Craft an Emotionally Charged Story That Will Resonate with Readers
+
+Emotional impact shouldn't be dropped into your novel as an afterthought or forced upon your story with a pair of pliers and an iron grip. It should be carefully sewn into the fabric of the story to create tension-filled moments that will keep readers turning pages. In Writing with Emotion, Tension, &amp; Conflict, you'll learn how to layer emotional moments and deep connections to create a tapestry filled with conflict, pathos, and genuine feeling.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kindle</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">258</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00G8OIFYU</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">67.74</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_92">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00GB0Z5I0</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NOLS Canoeing (NOLS Library)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Alexander Martin</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arts, Media &amp; Entertainment</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2013</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">-Planning and outfitting, including what you'll need on the water and in camp for long or short trips
+'-Using lines, basic strokes, basic maneuvers, and drills, rigging, loading and unloading, carrying and moving
+'-Covers techniques for whitewater and open water travel, navigation, and canoeing in ice
+'-Full-color photos and trustworthy text from the experts in outdoor education</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kindle</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">355</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00GB0Z5I0</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">58.34</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_93">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00GEEB992</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Michael Jackson, Inc.: The Rise, Fall, and Rebirth of a Billion-Dollar Empire</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zack O'Malley Greenburg</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Business &amp; Technology</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2014</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The surprising rags-to-riches-to-rags-to-riches story of how Michael Jackson grew a billion-dollar business.
+
+Michael Jackson is known by many as the greatest entertainer of all time, but he was also a revolutionary when it came to business. In addition to famously buying the Beatles’ publishing catalogue, Jackson was one of the first pop stars to launch his own clothing line, record label, sneakers, and video games—creating a fundamental shift in the monetization of fame and paving the way for entertainer-entrepreneurs like Jay Z and Diddy.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hardcover</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">304</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00GEEB992</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">101.63</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_94">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00GFV9JIM</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mixing in the Process Industries: Second Edition</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A W NIENOW</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Science,  Health &amp; Medicine</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1997</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">This volume is a valuable reference work for the student and the practising engineer in the chemical, pharmaceutical, minerals, food, plastics, paper and metallurgical industries.
+The second edition of this successful text has been thoroughly rewritten and updated. Based on the long running post-experience course produced by the University of Bradford, in association with the Institution of Chemical Engineers, it covers all aspects of mixing, from fundamentals through to design procedures in single and multi-phase systems. </Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kindle</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">432</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00GFV9JIM</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">296.05</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_95">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00GU3A894</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Clarissa's England: A gamely gallop through the English counties</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Clarissa Dickson Wright</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">History, Politics &amp; Society</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2012</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The quintessential Englishwoman Clarissa Dickson Wright, one of the Two Fat Ladies and author of Spilling the Beans, takes us on a personal journey through the country of her birth.
+
+From Cornwall to Cumbria, Norfolk to Northumbria she brings her extraordinary knowledge, huge passion, forthright opinions and inimitable wit to the distinctive history and regional character of every corner of England.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Young Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hardcover</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">288</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00GU3A894</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">37.62</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_96">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00GWRF6OA</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pokémon Adventures (Red and Blue), Vol. 1</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hidenori Kusaka</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arts, Media &amp; Entertainment</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Comic / Manga</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2018</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">All your favorite Pokémon game characters jump out of the screen into the pages of this action-packed manga!
+
+Red doesn't just want to train Pokémon, he wants to be their friend too. Bulbasaur and Poliwhirl seem game. But independent Pikachu won't be so easy to win over!
+
+And watch out for Team Rocket, Red... They only want to be your enemy!</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Children</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intermediate</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kindle</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">200</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00GWRF6OA</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">29.61</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_97">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00HG1LAXM</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Postmodernism, or, The Cultural Logic of Late Capitalism (Post-contemporary interventions)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fredric Jameson</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">History, Politics &amp; Society</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2012</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fredric Jamesons most wide-ranging work seeks to crystalizeadefinition of postmodernism.Jamesons inquiry looks atthepostmodern across a wide landscape, from high art to low frommarket ideology to architecture, from painting to punk film,fromvideo art to literature. About the Author Fredric Jameson is William A. Lane Professor of ComparativeLiterature and Director of both the Graduate Program inLiteratureand the Duke Center for Critical Theory at DukeUniversity. He haspublished widely on Marxism, literary theory,post-structuralism,and postmodernism. His books include Marxismand Form, The PrisonHouse of Language, The Political Unconscious,The Ideologies of Theory: Essays 1971 - 1986, Fables of Aggression,and LateMarxism: Adorno, or, The Persistence of the Dialectic.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hardcover</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">460</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00HG1LAXM</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">138.91</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_98">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00HGB70WM</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Piano Scales, Chords &amp; Arpeggios Lessons with Elements of Basic Music Theory: Fun, Step-By-Step Guide for Beginner to Advanced Levels (Book &amp; Streaming Videos)</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Damon Ferrante</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arts, Media &amp; Entertainment</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2013</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Piano Professor Damon Ferrante guides you through 140 step-by-step lessons (for beginner to advanced levels) and 30 streaming video lessons.
+
+This easy-to-follow method, used by thousands of piano students and teachers, is designed to be interactive, engaging and fun.</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Beginner</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kindle</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">158</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00HGB70WM</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">42.32</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_99">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B00HRY6RBS</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">How to Do Everything: iCloud, Second Edition</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jason R. Rich</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Business &amp; Technology</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2014</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">This all-new edition of How To Do Everything: iCloud fully covers iCloud’s versatile features and offers step-by-step directions on how to use each one, including Shared Photo Streams, the iWork for iCloud apps, and iCloud Keychain. You’ll learn how to set up iCloud, transfer and sync app-specific data, documents, files, photos, music, and other content among your computers and iOS mobile devices.
+</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kindle</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">440</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B00HRY6RBS</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">64.99</Price_MYR>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#book_100">
+  <rdf:type rdf:resource="#Book"/>
+  <ISBN rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B01M2BCXTT</ISBN>
+  <BookTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fall Down 7 Times Get Up 8: A Young Man's Voice from the Silence of Autism</BookTitle>
+  <Author rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Naoki Higashida</Author>
+  <Category rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Science,  Health &amp; Medicine</Category>
+  <Genre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-fiction</Genre>
+  <Years_of_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2017</Years_of_publication>
+  <Short_description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">“[Naoki Higashida’s] success as a writer now transcends his diagnosis. . . . His relative isolation—with words as his primary connection to the outside world—has allowed him to fully develop the powers of observation that are necessary for good writing, and he has developed rich, deep perspectives on ideas that many take for granted. . . . The diversity of Higashida’s writing, in both subject and style, fits together like a jigsaw puzzle of life put in place with humor and thoughtfulness.”—The Japan Times</Short_description>
+  <Language rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English</Language>
+  <Age_group rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adult</Age_group>
+  <Reading_level rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced</Reading_level>
+  <Format rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kindle</Format>
+  <Number_of_pages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">195</Number_of_pages>
+  <ProductURL rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.amazon.com/dp/B01M2BCXTT</ProductURL>
+  <Price_MYR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">38.09</Price_MYR>
+</owl:NamedIndividual>
+
+
+</rdf:RDF>
