@@ -283,6 +283,7 @@ class BookRecommendations:
             self.age_group_page,
             self.reading_level_page,
             self.language_page,
+            self.price_page,
             self.result_page
         ]
         self.current_step = 0
@@ -359,11 +360,15 @@ class BookRecommendations:
     def language_page(self):
         self.create_input_page("Which language do you prefer?", "language", "Language")
 
+    def price_page(self):
+        self.create_input_page("What is your preferred price range?", "price", "PriceCategory")
+
     def result_page(self):
         genre = self.answers.get("genre", "")
         age = self.answers.get("age_group", "")
         level = self.answers.get("reading_level", "")
         lang = self.answers.get("language", "")
+        price = self.answers.get("price", "")
 
         tk.Label(self.main_frame, text="📚 Your Recommendations", font=("Helvetica", 18, "bold"), bg="#f0f4f7").pack(pady=10)
 
@@ -399,13 +404,14 @@ class BookRecommendations:
         if genre:
             filter_lines.append(f"?book ex:hasGenre {sanitize_uri_value(genre)} .")
 
-
         if lang:
             filter_lines.append(f"?book ex:hasLanguage ex:{lang} .")
         if age:
             filter_lines.append(f"?book ex:hasAgeGroup ex:{age} .")
         if level:
             filter_lines.append(f"?book ex:hasReadingLevel ex:{level} .")
+        if price:
+            filter_lines.append(f"?book ex:hasPriceCategory ex:{price} .")
 
         filters_block = "\n            ".join(filter_lines)
 
