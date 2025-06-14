@@ -3,6 +3,8 @@ from tkinter import messagebox, ttk
 from rdflib import Graph, Namespace, URIRef
 from rdflib.namespace import RDF
 import webbrowser
+import os
+import xml.etree.ElementTree as ET
 # add if any
 
 # Load RDF graph
@@ -18,42 +20,80 @@ g.parse("TSW_book_recommender_system_books_v4.owl")
 EX = Namespace("http://example.org/book.owl#")  
 g.bind("ex", EX)
 
-# --- User Data (Temporary In-Memory Storage) ---
-users = {}
-current_user = None
+# --- User Data (Stored in XML) ---
+USER_XML = "users.xml"
+
+def load_users_from_xml():
+    users = {}
+    if not os.path.exists(USER_XML):
+        return users
+    tree = ET.parse(USER_XML)
+    root = tree.getroot()
+    for user in root.findall("user"):
+        email = user.find("email").text.strip().lower()
+        password = user.find("password").text
+        users[email] = password
+    return users
+
+def save_user_to_xml(email, password):
+    if not os.path.exists(USER_XML):
+        root = ET.Element("users")
+        tree = ET.ElementTree(root)
+    else:
+        tree = ET.parse(USER_XML)
+        root = tree.getroot()
+
+    user_elem = ET.Element("user")
+    email_elem = ET.SubElement(user_elem, "email")
+    email_elem.text = email
+    pw_elem = ET.SubElement(user_elem, "password")
+    pw_elem.text = password
+    root.append(user_elem)
+
+    tree.write(USER_XML)
 
 # --- Login & Register Page ---
 class LoginRegister:
     def __init__(self, root):
         self.root = root
         self.root.title("SemantiRead - Login/Register")
-        self.root.geometry("500x300")
+        self.root.geometry("500x380")
 
         self.frame = tk.Frame(self.root)
         self.frame.pack(padx=20, pady=20)
         tk.Label(self.frame, text="Welcome to SemantiRead", font=("Calibri", 20)).grid(row=0, columnspan=2, pady=10)
 
-        tk.Label(self.frame, text="Email", font=("Calibri", 14)).grid(row=1, column=0)
+        tk.Label(self.frame, text="Email", font=("Calibri", 14)).grid(row=1, column=0, sticky="e", padx=10, pady=5)
         self.email_entry = tk.Entry(self.frame, font=("Calibri", 14))
-        self.email_entry.grid(row=1, column=1)
+        self.email_entry.grid(row=1, column=1, padx=10, pady=5)
 
-        tk.Label(self.frame, text="Password", font=("Calibri", 14)).grid(row=2, column=0)
+        tk.Label(self.frame, text="Password", font=("Calibri", 14)).grid(row=2, column=0, sticky="e", padx=10, pady=5)
         self.pass_entry = tk.Entry(self.frame, show="*", font=("Calibri", 14))
-        self.pass_entry.grid(row=2, column=1)
+        self.pass_entry.grid(row=2, column=1, padx=10, pady=5)
 
-        tk.Label(self.frame, text="Confirm Password", font=("Calibri", 14)).grid(row=3, column=0)
+        tk.Label(self.frame, text="Confirm Password", font=("Calibri", 14)).grid(row=3, column=0, sticky="e", padx=10, pady=5)
         self.confirm_entry = tk.Entry(self.frame, show="*", font=("Calibri", 14))
-        self.confirm_entry.grid(row=3, column=1)
+        self.confirm_entry.grid(row=3, column=1, padx=10, pady=5)
 
-        tk.Button(self.frame, text="Register", font=("Calibri", 12), bg="lightblue", width=10,
-                  command=self.register).grid(row=4, column=0, pady=20)
-        tk.Button(self.frame, text="Login", font=("Calibri", 12), bg="lightgreen", width=10,
-                  command=self.login).grid(row=4, column=1, pady=20)
+        self.show_pw_var = tk.BooleanVar()
+        tk.Checkbutton(self.frame, text="Show Password", variable=self.show_pw_var, command=self.toggle_password).grid(row=4, column=1, sticky="w", pady=5, padx=10)
+
+        button_frame = tk.Frame(self.frame)
+        button_frame.grid(row=5, column=0, columnspan=2, pady=10)
+        tk.Button(button_frame, text="Register", font=("Calibri", 12), bg="lightblue", width=10,
+                  command=self.register).pack(side="left", padx=10)
+        tk.Button(button_frame, text="Login", font=("Calibri", 12), bg="lightgreen", width=10,
+                  command=self.login).pack(side="left", padx=10)
+        
+        tk.Button(self.frame, text="Forget Password", font=("Calibri", 12), bg="mistyrose", width=25,
+                  command=self.prompt_email_for_reset).grid(row=6, column=0, columnspan=2, pady=10)
 
     def register(self):
-        email = self.email_entry.get()
+        users = load_users_from_xml()
+        email = self.email_entry.get().strip().lower()
         pw = self.pass_entry.get()
         cpw = self.confirm_entry.get()
+
         if not email or not pw or not cpw:
             messagebox.showerror("Error", "Please fill in all fields")
         elif pw != cpw:
@@ -63,36 +103,111 @@ class LoginRegister:
         elif email in users:
             messagebox.showerror("Error", "Email already registered")
         elif "@" not in email or "." not in email.split("@")[-1]:
-            messagebox.showerror("Error", "Invalid email format (e.g., example@gmail.com)")
+            messagebox.showerror("Error", "Please enter a valid email address. e.g. example@domain.com")
         else:
-            users[email] = pw
+            save_user_to_xml(email, pw)
             messagebox.showinfo("Success", "Registered successfully!")
-            # self.clear_entries()
+            self.email_entry.delete(0, tk.END)
+            self.pass_entry.delete(0, tk.END)
+            self.confirm_entry.delete(0, tk.END)
 
     def login(self):
-        global current_user
-        email = self.email_entry.get()
+        users = load_users_from_xml()
+        email = self.email_entry.get().strip().lower()
         pw = self.pass_entry.get()
         cpw = self.confirm_entry.get()
+
         if not email or not pw or not cpw:
             messagebox.showerror("Error", "Please fill in all fields")
         elif "@" not in email or "." not in email.split("@")[-1]:
-            messagebox.showerror("Error", "Invalid email format (e.g., example@gmail.com)")
+            messagebox.showerror("Error", "Please enter a valid email address. e.g. example@domain.com")
         elif email not in users:
             messagebox.showerror("Error", "Email not registered")
+        elif pw != cpw:
+            messagebox.showerror("Error", "Passwords do not match")
         elif users[email] != pw:
             messagebox.showerror("Error", "Incorrect password")
         else:
-            current_user = email
+            self.current_user = email
             name = email.split("@")[0].capitalize()
+
             messagebox.showinfo("Success", f"Welcome, {name}!")
             self.frame.destroy()
             MainPage(self.root, name)
 
-    def clear_entries(self):
-        self.email_entry.delete(0, tk.END)
-        self.pass_entry.delete(0, tk.END)
-        self.confirm_entry.delete(0, tk.END)
+    def toggle_password(self):
+        show = "" if self.show_pw_var.get() else "*"
+        self.pass_entry.config(show=show)
+        self.confirm_entry.config(show=show)
+
+    def prompt_email_for_reset(self):
+        email = self.email_entry.get().strip().lower()
+        if not email:
+            messagebox.showerror("Error", "Please enter your email first")
+            return
+
+        users = load_users_from_xml()
+        if email not in users:
+            messagebox.showerror("Error", "Email not registered")
+            return
+
+        ChangePasswordWindow(self.root, email)
+    
+class ChangePasswordWindow:
+    def __init__(self, parent, email):
+        self.email = email
+        self.top = tk.Toplevel(parent)
+        self.top.title("SemantiRead - Change Password")
+        self.top.geometry("500x300")
+
+        tk.Label(self.top, text="Change Your Password", font=("Calibri", 20)).pack(pady=15)
+
+        self.frame = tk.Frame(self.top)
+        self.frame.pack(pady=10)
+
+        tk.Label(self.frame, text="New Password:", font=("Calibri", 14)).grid(row=0, column=0, pady=5, sticky="e")
+        self.new_entry = tk.Entry(self.frame, show="*", font=("Calibri", 14), width=25)
+        self.new_entry.grid(row=0, column=1)
+
+        tk.Label(self.frame, text="Confirm New Password:", font=("Calibri", 14)).grid(row=1, column=0, pady=5, sticky="e")
+        self.confirm_entry = tk.Entry(self.frame, show="*", font=("Calibri", 14), width=25)
+        self.confirm_entry.grid(row=1, column=1)
+
+        self.show_pw_var = tk.BooleanVar()
+        tk.Checkbutton(self.frame, text="Show Password", variable=self.show_pw_var,
+                       command=self.toggle_password).grid(row=2, column=1, sticky="w", pady=5)
+
+        tk.Button(self.top, text="Reset Password", command=self.update_password,
+                  bg="mistyrose", fg="black", font=("Calibri", 12)).pack(pady=20)
+
+    def toggle_password(self):
+        show = "" if self.show_pw_var.get() else "*"
+        self.new_entry.config(show=show)
+        self.confirm_entry.config(show=show)
+
+    def update_password(self):
+        new = self.new_entry.get()
+        confirm = self.confirm_entry.get()
+
+        if not new or not confirm:
+            messagebox.showerror("Error", "Please fill in all fields")
+        elif new != confirm:
+            messagebox.showerror("Error", "Passwords do not match")
+        elif len(new) < 6:
+            messagebox.showerror("Error", "Password must be at least 6 characters")
+        else:
+            self._save_new_password(self.email, new)
+            messagebox.showinfo("Success", "Password updated successfully!")
+            self.top.destroy()
+
+    def _save_new_password(self, email, new_password):
+        tree = ET.parse(USER_XML)
+        root = tree.getroot()
+        for user in root.findall("user"):
+            if user.find("email").text.strip().lower() == email:
+                user.find("password").text = new_password
+                break
+        tree.write(USER_XML)
 
 # --- Main Page After Login ---
 class MainPage:
