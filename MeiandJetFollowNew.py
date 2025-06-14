@@ -341,7 +341,7 @@ class BookRecommendations:
 
 
     def welcome_page(self):
-        tk.Label(self.main_frame, text="Hi, there are a few questions for you today.\nLet's start to find your custom recommendation.",
+        tk.Label(self.main_frame, text="Hi there! Ready to find your perfect book match?\nLet’s get started with a few quick questions.",
                  font=("Helvetica", 16), bg="#f0f4f7", wraplength=500, justify="center").pack(pady=60)
         tk.Button(self.main_frame, text="Start", font=("Arial", 12), bg="#4a90e2", fg="white",
                   command=self.next_step).pack(pady=20)
@@ -349,19 +349,19 @@ class BookRecommendations:
                   font=("Arial", 10), bg="gray", fg="white").pack(pady=10)
 
     def genre_page(self):
-        self.create_input_page("What genre would you choose?", "genre", "Genre")
+        self.create_input_page("What genre do you enjoy most?", "genre", "Genre")
 
     def age_group_page(self):
-        self.create_input_page("Which age group do you belong to?", "age_group", "AgeGroup")
+        self.create_input_page("Which age group best describes you?", "age_group", "AgeGroup")
 
     def reading_level_page(self):
-        self.create_input_page("What is your reading level?", "reading_level", "ReadingLevel")
+        self.create_input_page("How would you describe your reading level?", "reading_level", "ReadingLevel")
 
     def language_page(self):
-        self.create_input_page("Which language do you prefer?", "language", "Language")
+        self.create_input_page("What language do you prefer to read in?", "language", "Language")
 
     def price_page(self):
-        self.create_input_page("What is your preferred price range?", "price", "PriceCategory")
+        self.create_input_page("What’s your ideal price range?", "price", "PriceCategory")
 
     def result_page(self):
         genre = self.answers.get("genre", "")
