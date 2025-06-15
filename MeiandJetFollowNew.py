@@ -418,7 +418,7 @@ class BookRecommendations:
     def back_to_main(self):
         self.root.destroy()
         root = tk.Tk()
-        MainPage(root, self.user_name)  # Replace with your actual MainPage class
+        MainPage(root, self.user_name) 
         root.mainloop()
 
     def get_distinct_values(self, property_uri):
@@ -434,7 +434,7 @@ class BookRecommendations:
         tk.Label(self.main_frame, text=question, font=("Helvetica", 18), bg="#f0f4f7").pack(pady=20)
 
         value_list = self.get_distinct_values(f"has{property_name}")
-        combo = ttk.Combobox(self.main_frame, values=value_list, font=("Arial", 12), state="readonly")  # 👈 Disable typing
+        combo = ttk.Combobox(self.main_frame, values=value_list, font=("Arial", 12), state="readonly") 
         combo.pack(pady=10)
 
         def save_answer():
@@ -504,8 +504,6 @@ class BookRecommendations:
         scrollbar.config(command=tree.yview)
 
         self.recommended_books = []
-
-        # Mapping user answers to ontology-safe names
        
 
         def sanitize_uri_value(val):
@@ -513,7 +511,7 @@ class BookRecommendations:
             return f"<http://example.org/book.owl#{safe_val}>"
 
 
-        #  Build FILTER section using URI references, not string literals
+        
         filter_lines = []
 
         if genre:
